@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.FileManager" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorPrimary">@color/candy_sky</item>
+        <item name="android:colorAccent">@color/candy_mint</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_soft</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <color name="candy_sky">#007AFF</color>
+    <color name="candy_tomato">#FF3B30</color>
+    <color name="candy_lemon">#FFCC00</color>
+    <color name="candy_mint">#34C759</color>
+    <color name="candy_lime">#A8E600</color>
+    <color name="candy_grape">#BF5AF2</color>
+    <color name="candy_bubblegum">#FF2D92</color>
+    <color name="candy_tangerine">#FF9500</color>
+
+    <color name="ink">#F5F5F7</color>
+    <color name="ink_soft">#98989D</color>
+    <color name="ink_faint">#8E8E93</color>
+
+    <color name="background">#000000</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="separator">#38383A</color>
+</resources>
